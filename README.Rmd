@@ -32,7 +32,13 @@ directed when the data determine its direction and undirected otherwise.
 
 ## Installation
 
-Install the development version from GitHub:
+Install the released version from CRAN:
+
+```{r}
+install.packages("LEWIS")
+```
+
+Or install the development version from GitHub:
 
 ```{r}
 # install.packages("remotes")
@@ -45,16 +51,11 @@ To also build the vignette, use
 remotes::install_github("bitansa/LEWIS", build_vignettes = TRUE)
 ```
 
-Once the package is on CRAN, install it with:
-
-```{r}
-install.packages("LEWIS")
-```
-
-The package contains C++ and Fortran code. Installing from GitHub needs
-compilers for both: the Xcode command line tools and the GNU Fortran
-compiler of <https://mac.r-project.org/tools/> on macOS, Rtools on
-Windows, and `g++` and `gfortran` on Linux.
+The package contains C++ and Fortran code. Installing from GitHub, or from
+CRAN before the binary packages are built, needs compilers for both: the
+Xcode command line tools and the GNU Fortran compiler of
+<https://mac.r-project.org/tools/> on macOS, Rtools on Windows, and `g++`
+and `gfortran` on Linux.
 
 ## Quick start
 
